@@ -9,7 +9,7 @@ A multifunctional feature packed SimHub Dashboard (DDU) and ecosystem.
 </p>
 
 <h4 align="center">
-<strong>Plugin v4.4.0.0 & Dashboards v5.4.0 / Dash Pro v1.4.0 / Pit Wall v3.4.0</strong>
+<strong>Plugin v4.4.0.1 & Dashboards v5.4.0 / Dash Pro v1.4.0 / Pit Wall v3.4.0</strong>
 </h4>
 
 
