@@ -9,7 +9,7 @@ A multifunctional feature packed SimHub Dashboard (DDU) and ecosystem.
 </p>
 
 <h4 align="center">
-<strong>Plugin v4.3.0.0 & Dashboards v5.3.0 / Dash Pro v1.3.0 / Pit Wall v3.3.0</strong>
+<strong>Plugin v4.4.0.0 & Dashboards v5.4.0 / Dash Pro v1.4.0 / Pit Wall v3.4.0</strong>
 </h4>
 
 
@@ -269,7 +269,7 @@ In the [Releases](https://github.com/cdemetriadis/lovely-dashboard/releases) sec
 11. **Lovely Dashboard XLC** - (1280x480)
 12. **Lovely Dashboard MXL** - (1280x400)
 13. **Lovely Dashboard UXL** - (1920x480)
-14. **Lovely Dashboard Nano** - (800x286)
+14. **Lovely Dashboard Nano** - (800x268)
 15. **Lovely DisplayDash** - (600x686)
 16. **Lovely Overlay** - (1140x360)
 17. **Lovely Tower** - (370x850)
@@ -280,7 +280,7 @@ In the [Releases](https://github.com/cdemetriadis/lovely-dashboard/releases) sec
 ### Member Dashboards
 Available to **Pro & Gold Lovely Members** in the Lovely Plugin's **Dashboard Manager**:
 
-1. **Lovely Dash Pro** - (854x480, 1280x480, 1280x400, 1920x480) - [What is Lovely Dash Pro?](#what-is-lovely-dash-pro)
+1. **Lovely Dash Pro** - (854x480, 1280x480, 1280x400, 1920x480, 800x268) - [What is Lovely Dash Pro?](#what-is-lovely-dash-pro)
 2. **Lovely Pit Wall** - (1920x1080)
 3. **Lovely Pit Wall Portrait** - (1080x1920)
 
